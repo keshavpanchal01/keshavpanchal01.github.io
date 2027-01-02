@@ -1,14 +1,16 @@
 # Keshav Panchal | Professional Portfolio
 
-Responsive static portfolio presenting a medical graduate's healthcare analytics and technology work.
-
 [View portfolio](https://keshavpanchal01.github.io/)
 
-**Purpose:** Give recruiters a clear introduction and access to project repositories.
+A personal website bringing my medical background, healthcare analytics projects and technology products together in one place.
 
-**Contribution:** Portfolio curation, project presentation and web interface.
+**How it works:** A responsive website with project descriptions and links that let recruiters explore my work.
 
-**Stack:** HTML5 · CSS · responsive layout; no backend or build step.
+**My contribution:** Curated the projects and designed their presentation.
+
+**Why it matters:** Gives recruiters a quick way to understand the problems I work on and the tools I use.
+
+**Technology:** HTML, CSS, responsive web design; no backend or build step.
 
 ## Selected work
 
